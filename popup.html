@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Speed Controller</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Video Speed Controller</h2>
+    <label class="switch">
+      <input type="checkbox" id="toggle-enabled" checked>
+      <span class="slider"></span>
+    </label>
+    <span>Enable Extension</span>
+    <div class="hotkeys">
+      <label>Increase Speed Key: <input id="inc-key" maxlength="1" value="E"></label>
+      <label>Decrease Speed Key: <input id="dec-key" maxlength="1" value="W"></label>
+      <label>Reset Speed Key: <input id="reset-key" maxlength="1" value="Q"></label>
+    </div>
+    <button id="save-speed">Save Current Speed for All Videos</button>
+    <div class="dev-credit">By MK Shaon</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html> 
